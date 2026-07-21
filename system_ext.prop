@@ -1,0 +1,22 @@
+## Audio
+persist.audio.endcall.delay=250
+
+## CSC
+ro.vendor.cscsupported=1
+
+## Display
+ro.surface_flinger.use_color_management=true
+
+## IMS
+persist.radio.use.legacy.emergency.stack=true
+persist.radio.use.legacy.emergency.query=true
+
+## Media
+media.settings.xml=/vendor/etc/media_profiles_vendor.xml
+
+## Rotation
+persist.demo.hdmirotationlock=false
+
+## Wi-Fi
+ro.boot.wificountrycode=00
+wifi.direct.interface=p2p0

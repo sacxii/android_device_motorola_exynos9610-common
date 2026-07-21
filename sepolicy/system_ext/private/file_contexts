@@ -1,0 +1,6 @@
+##########################
+## Devices
+##
+
+# FM Radio
+/dev/radio0                         u:object_r:fm_device:s0

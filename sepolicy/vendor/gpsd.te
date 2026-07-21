@@ -1,0 +1,16 @@
+allow gpsd gnss_device:chr_file rw_file_perms;
+
+dontaudit gpsd system_data_file:dir search;
+
+allow gpsd self:capability net_raw;
+
+allow gpsd sysfs_socinfo:file r_file_perms;
+
+allow gpsd hal_exynos_rild_hwservice:hwservice_manager find;
+
+binder_call(gpsd, rild)
+
+get_prop(gpsd, bootanim_system_prop)
+get_prop(gpsd, radio_control_prop)
+
+wakelock_use(gpsd)

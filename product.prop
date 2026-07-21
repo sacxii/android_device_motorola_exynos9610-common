@@ -1,0 +1,32 @@
+## Audio
+audio.record.delay=60
+
+# eBPF
+ro.bpf.kver_override=5.10.239
+
+## GMS
+ro.opa.eligible_device=true
+ro.gwfcactivation.disabled_carriers=1187,1492,1839
+
+## IMS
+ro.telephony.block_binder_thread_on_incoming_calls=false
+
+## LMK
+ro.lmk.kill_heaviest_task=true
+ro.lmk.thrashing_limit=30
+ro.lmk.swap_free_low_percentage=20
+ro.lmk.swap_util_max=90
+ro.lmk.psi_complete_stall_ms=150
+ro.lmk.use_psi=true
+ro.lmk.psi_partial_stall_ms=70
+ro.lmk.downgrade_pressure=60
+ro.lmk.upgrade_pressure=80
+ro.lmk.critical=0
+# Standard 4 GB + zram minfree ladder (pages:oom_adj)
+ro.lmk.minfree_levels=18432:0:23040:100:27648:200:32256:250:36864:900:40960:950
+
+## Moto
+ro.mot.build.customerid=retail
+
+## RIL
+ril.subscription.types=RUIM

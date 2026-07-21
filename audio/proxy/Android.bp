@@ -1,0 +1,35 @@
+//
+// SPDX-FileCopyrightText: 2017 The Android Open Source Project
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_library_shared {
+    name: "libaudioproxy",
+    vendor: true,
+
+    srcs: [
+        "audio_proxy.c",
+    ],
+    include_dirs: [
+        "hardware/samsung_slsi-linaro/exynos/include/libaudio/audiohal",
+        "external/tinyalsa/include",
+        "external/tinycompress/include",
+        "external/kernel-headers/original/uapi/sound",
+    ],
+
+    header_libs: ["libhardware_headers"],
+    shared_libs: [
+        "liblog",
+        "libcutils",
+        "libtinyalsa",
+        "libtinycompress",
+        "libaudioutils",
+        "libaudioroute",
+        "libalsautils",
+    ],
+
+    cflags: [
+        "-Wno-unused-parameter",
+    ],
+}

@@ -1,0 +1,50 @@
+####################################
+## Properties
+##
+
+# Audio
+vendor.audio_hal.                   u:object_r:vendor_audio_prop:s0
+
+# Boot
+ro.boot.carrier                     u:object_r:moto_boot_prop:s0
+
+# Camera
+persist.vendor.camera.privapp.list  u:object_r:vendor_camera_prop:s0
+persist.vendor.sys.camera.          u:object_r:vendor_camera_prop:s0
+ro.build.PDA                        u:object_r:vendor_camera_prop:s0
+
+# Charon
+custom.charon.status                u:object_r:vendor_ims_prop:s0
+vendor.charon                       u:object_r:vendor_ims_prop:s0
+vendor.charon.route                 u:object_r:vendor_ims_prop:s0
+vendor.pktrouter                    u:object_r:vendor_ims_prop:s0
+
+# Chip
+ro.hardware.chipname                u:object_r:deprecated_soc_prop:s0 exact string
+
+# HWC
+ro.vendor.ddk.set.afbc              u:object_r:vendor_hwc_prop:s0
+ro.vendor.winupdate                 u:object_r:vendor_hwc_prop:s0
+vendor.hwc.display.                 u:object_r:vendor_hwc_prop:s0
+
+# Misc
+persist.data.df.                    u:object_r:vendor_default_prop:s0
+persist.data.wda.enable             u:object_r:vendor_default_prop:s0
+ro.vendor.cscsupported              u:object_r:vendor_default_prop:s0
+
+# Radio
+persist.vendor.radio.               u:object_r:vendor_moto_radio_prop:s0
+persist.vendor.ril.                 u:object_r:vendor_moto_radio_prop:s0
+ro.product.model.dm                 u:object_r:vendor_moto_radio_prop:s0
+ro.radio.imei.sv                    u:object_r:vendor_moto_radio_prop:s0
+vendor.radio.cp.                    u:object_r:vendor_moto_radio_prop:s0
+vendor.radio.ril.                   u:object_r:vendor_moto_radio_prop:s0
+vendor.radio.smsdomain              u:object_r:vendor_moto_radio_prop:s0
+vendor.ril.                         u:object_r:vendor_moto_radio_prop:s0
+
+# rmnet
+persist.rmnet.data.enable           u:object_r:vendor_default_prop:s0
+persist.rmnet.mux                   u:object_r:rmnet_mux_prop:s0
+
+# WLAN
+vendor.wlan.                        u:object_r:vendor_wifi_prop:s0

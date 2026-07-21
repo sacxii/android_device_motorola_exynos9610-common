@@ -1,0 +1,2 @@
+dontaudit statsd system_data_file:file r_file_perms;
+dontaudit statsd system_data_file:dir { create_dir_perms link unlink };
